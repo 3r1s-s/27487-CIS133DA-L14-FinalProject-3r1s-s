@@ -352,3 +352,42 @@ footer {
 .year {
     font-weight: bold;
 }
+
+@media (min-width: 700px) {
+
+    .content-panel {
+        padding: 2.5rem;
+    }
+
+    .action-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .two-col {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 699px) {
+    body {
+        font-size: 17px;
+    }
+
+    .site-header nav {
+        justify-content: center;
+    }
+
+    .nav-list {
+        justify-content: center;
+    }
+
+    .home-page {
+        background-attachment: scroll;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
