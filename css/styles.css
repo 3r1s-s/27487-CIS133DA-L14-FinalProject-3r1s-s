@@ -187,3 +187,18 @@ section {
     gap: 2rem;
     align-items: start;
 }
+
+figure {
+    margin: 1.5rem 0;
+}
+
+figure img {
+    display: block;
+    border: 2px solid var(--teal);
+    border-radius: 0.35rem;
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Request one-on-one help with a phone, tablet, or computer.">
+    <meta name="keywords" content="tech help, request a lesson, senior tech support, digital skills">
+    <meta name="author" content="Eris Schaffer">
+    <title>Get Help | Tech Literacy</title>
+    <link rel="icon" href="images/favicon.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-label="Tech Literacy home">
+                <span>Tech Literacy</span>
+            </a>
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="learn.html">Learn</a></li>
+                <li><a href="help.html" aria-current="page">Get Help</a></li>
+                <li><a href="policy.html">Policy</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="content-panel">
+        <h1>Ask for a Hand</h1>
+        <p>Stuck on something? Tell us what device you use and what you would like to learn, and we will reply by email.
+            There are no silly questions here.</p>
+
+        <figure>
+            <img src="images/help-laptop.jpg" width="1200" height="795"
+                alt="Close-up of hands typing on a laptop keyboard">
+            <figcaption>You can ask for help with a phone, tablet, laptop, or desktop computer. (Pixel.la Free Stock
+                Photos, 2013)</figcaption>
+        </figure>
+
+        <form id="help-form" action="#form-message" method="post">
+            <div>
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+
+            <div>
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div>
+                <label for="device">Device you use</label>
+                <select id="device" name="device" required>
+                    <option value="">Choose one</option>
+                    <option value="phone">Phone</option>
+                    <option value="tablet">Tablet</option>
+                    <option value="computer">Laptop or desktop computer</option>
+                    <option value="not-sure">Not sure</option>
+                </select>
+            </div>
+
+            <fieldset aria-describedby="topic-help">
+                <legend>Topics you want help with</legend>
+                <p id="topic-help">Choose at least one topic.</p>
+                <ul>
+                    <li>
+                        <input type="checkbox" id="topic-email" name="topics" value="email">
+                        <label for="topic-email">Email</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="topic-video" name="topics" value="video calls">
+                        <label for="topic-video">Video calls</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="topic-passwords" name="topics" value="passwords">
+                        <label for="topic-passwords">Passwords</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="topic-scams" name="topics" value="scams">
+                        <label for="topic-scams">Scams</label>
+                    </li>
+                    <li>
+                        <input type="checkbox" id="topic-other" name="topics" value="something else">
+                        <label for="topic-other">Something else</label>
+                    </li>
+                </ul>
+            </fieldset>
+
+            <div>
+                <label for="request">What would you like help with?</label>
+                <textarea id="request" name="request" rows="6" maxlength="500" aria-describedby="count"
+                    required></textarea>
+                <p id="count" class="count" aria-live="polite">0 of 500 characters</p>
+            </div>
+
+            <button type="submit">Send my request</button>
+
+            <p id="form-message" class="form-message" role="status" hidden></p>
+        </form>
+    </main>
+
+    <footer>
+        <p><a href="policy.html">Site policy and accessibility</a></p>
+        <p>&copy; <span class="year">2026</span> Eris Schaffer.</p>
+    </footer>
+</body>
+
+</html>
